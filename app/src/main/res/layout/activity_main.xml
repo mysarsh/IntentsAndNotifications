@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="94dp"
+        android:fontFamily="sans-serif-black"
+        android:text="hello!                                     Miassar Shamla 1210519"
+        android:textAlignment="center"
+        android:textAppearance="@style/TextAppearance.AppCompat.Body1"
+        android:textColor="#5A7C5B"
+        android:textSize="34sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/button_dial"
+        android:layout_width="match_parent"
+        android:layout_height="123dp"
+        android:backgroundTint="#5A7C5B"
+        android:text="open dial"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:iconTint="#03A9F4"
+        app:strokeColor="#5A7C5B" />
+
+    <Button
+        android:id="@+id/button_gmail"
+        android:layout_width="match_parent"
+        android:layout_height="123dp"
+        android:backgroundTint="#5A7C5B"
+        android:text="open Gmail"
+        android:textAlignment="center"
+        android:textSize="34sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/button_maps"
+        android:layout_width="match_parent"
+        android:layout_height="123dp"
+        android:backgroundTint="#5A7C5B"
+        android:text="open Google Maps"
+        android:textAlignment="center"
+        android:textSize="34sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/button_notification"
+        android:layout_width="match_parent"
+        android:layout_height="123dp"
+        android:backgroundTint="#5A7C5B"
+        android:text="Display a Notification"
+        android:textAlignment="center"
+        android:textSize="34sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/button_toast"
+        android:layout_width="match_parent"
+        android:layout_height="123dp"
+        android:backgroundTint="#5A7C5B"
+        android:text="Display A Toast MAssege"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+</LinearLayout>
